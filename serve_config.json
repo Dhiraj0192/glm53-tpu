@@ -1,0 +1,13 @@
+{
+  "streams": 3,
+  "max_len": 262144,
+  "reasoning_effort_default": "low",
+  "vision": true,
+  "keepalive_min": 480,
+  "expert_datasets": [
+    "anveshbonagiri/glm-5-3-flash-iq3xxs-part1",
+    "anveshbonagiri/glm-5-3-flash-iq3xxs-part2"
+  ],
+  "serve_dataset": "anveshbonagiri/glm-5-3-flash-serve-runtime",
+  "serve_fallback": []
+}
